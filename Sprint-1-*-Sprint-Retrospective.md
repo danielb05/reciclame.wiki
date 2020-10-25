@@ -1,0 +1,35 @@
+# Sprint Retrospective Reciclame (21-10-2020)
+
+|   Assistant   |      Role     |
+| ------------- | ------------- |
+| Albert P.     | Developer |
+| Daniel V.     | Scrum Master / Developer|
+| Francesc C.   | Developer  |
+| Ziad A.       | Developer |
+
+
+## Retrospective Overview 
+
+| Team Member  | Issue Found  |  
+|---|---|
+| Albert P. | Description of the identified issue in the team/management/development  |   
+| Daniel V. |  Description of the identified issue in the team/management/development |  
+| Francesc C. |  Description of the identified issue in the team/management/development |
+| Ziad A.|  Description of the identified issue in the team/management/development |
+
+## Restrospective Actions
+
+| Action  | Description |  
+|---|---|
+| Action 1  | Description of the action to overcome the identified issues  |   
+| Action 2 |  Description of the action to overcome the identified issues  |  
+| Action 3 |  Description of the action to overcome the identified issues  |
+
+## Next Sprint Team Organization
+
+| Assistant  | Role  |  
+|---|---|
+| Albert P.     | Developer |
+| Daniel V.     | Developer |
+| Francesc C.   | Developer  |
+| Ziad A.       | Developer | 
