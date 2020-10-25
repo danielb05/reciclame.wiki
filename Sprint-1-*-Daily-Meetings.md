@@ -13,7 +13,7 @@
 
 ***
 
-DAILY MEETING 21-10-2020
+## DAILY MEETING 21-10-2020
 
 | Who | Yesterday | Today | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
@@ -22,13 +22,13 @@ DAILY MEETING 21-10-2020
 | Francesc | Worked on product backlog (#1, #2, #3, #4, #5, #20) and also on Issues #34, #35 | |  |
 | Ziad | Worked on product backlog (#1, #2, #3, #4, #5, #20) and also on Issue #34 | |  |
 
-## Problems/Difficulties
+### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
 |  |  | | |
 
 
-## Actions
+### Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 |  |  |  | |
@@ -40,7 +40,7 @@ I: Information
 
 ***
 
-DAILY MEETING 26-10-2020
+## DAILY MEETING 26-10-2020
 
 | Who | Yesterday | Today | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
@@ -49,13 +49,13 @@ DAILY MEETING 26-10-2020
 | Francesc | | |  |
 | Ziad | | |  |
 
-## Problems/Difficulties
+### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
 |  |  | | |
 
 
-## Actions
+### Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 |  |  |  | |
