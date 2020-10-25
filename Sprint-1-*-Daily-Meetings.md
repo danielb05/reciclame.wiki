@@ -1,6 +1,6 @@
-# Daily Meetings
-
 ## Sprint 1
+
+# Daily Meetings
 
 ***
 
