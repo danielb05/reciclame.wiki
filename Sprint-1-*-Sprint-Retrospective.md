@@ -17,6 +17,11 @@
 | Francesc C. |  Description of the identified issue in the team/management/development |
 | Ziad A.|  Description of the identified issue in the team/management/development |
 
+## Positive, Neutral, and Negative Points
+
+| Positive  | Neutral |  Negative
+|---|---|---|
+
 ## Restrospective Actions
 
 | Action  | Description |  
