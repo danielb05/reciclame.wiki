@@ -7,7 +7,7 @@
 |   Assistant   |      Role     |
 | ------------- | ------------- |
 | Albert P.     | Developer |
-| Daniel V.     | Scrum Master |
+| Daniel V.     | Scrum Master / Developer|
 | Francesc C.   | Developer  |
 | Ziad A.       | Developer |
 
