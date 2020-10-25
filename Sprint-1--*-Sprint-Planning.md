@@ -10,7 +10,7 @@
 
 ## Spring Planing Overview
 
-file:///C:/Users/Daniel/Documents/UDL/3%20semester/IT%20Project%20Management%20-%20103081/Kanaban%20-%20Sprint%201.png
+![Current Kanban](https://user-images.githubusercontent.com/14106815/97105548-f4ff4e80-16bb-11eb-9a65-e08d7f1c9273.png)
 
 
 Considering the proposed distribution in the model Kanban, the overall activities to be performed by the team are: 
