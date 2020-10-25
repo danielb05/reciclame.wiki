@@ -17,10 +17,10 @@
 
 | Who | Yesterday | Today | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
-| Albert | Worked on product backlog (#1, #2, #3, #4, #5, #20)| |  |
-| Daniel | Worked on product backlog (#1, #2, #3, #4, #5, #20) | |  |
-| Francesc | Worked on product backlog (#1, #2, #3, #4, #5, #20) and also on Issues #34, #35 | |  |
-| Ziad | Worked on product backlog (#1, #2, #3, #4, #5, #20) and also on Issue #34 | |  |
+| Albert | Worked on product backlog (#1, #2, #3, #4, #5, #20)| Keep Learning Flutter; Sprint Planning; Scrum Poker; |  |
+| Daniel | Worked on product backlog (#1, #2, #3, #4, #5, #20) | Keep Learning Flutter; Sprint Planning; Scrum Poker; |  |
+| Francesc | Worked on product backlog (#1, #2, #3, #4, #5, #20) and also on Issues #34, #35 | Keep Learning Flutter; Sprint Planning; Scrum Poker; |  |
+| Ziad | Worked on product backlog (#1, #2, #3, #4, #5, #20) and also on Issue #34 | Keep Learning Flutter; Sprint Planning; Scrum Poker; |  |
 
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
