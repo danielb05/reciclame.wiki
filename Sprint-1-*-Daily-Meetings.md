@@ -44,10 +44,10 @@ I: Information
 
 | Who | Yesterday | Today | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
-| Albert | Learning Flutter, Configure environment | Learning Flutter |  |
-| Daniel | Adjust Github, Scrum | Configure environment |  |
-| Francesc | Learning Flutter, Configure environment, Create Project | Define Class Diagram |  |
-| Ziad |  Learning Flutter, Adobe XD, Configure environment | |  |
+| Albert | Learning Flutter, Configure environment | Learning Flutter, Learning About Backend |  |
+| Daniel | Adjust Github, Scrum | Configure environment, Learning Flutter and About Backend |  |
+| Francesc | Learning Flutter, Configure environment, Create Project | Define Class Diagram, Learning About Backend |  |
+| Ziad |  Learning Flutter, Adobe XD, Configure environment | Learning Flutter, Learning About Backend |  |
 
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
