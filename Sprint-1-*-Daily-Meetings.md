@@ -44,10 +44,10 @@ I: Information
 
 | Who | Yesterday | Today | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
-| Albert | | |  |
-| Daniel | | |  |
-| Francesc | | |  |
-| Ziad | | |  |
+| Albert | Learning Flutter, Configure environment | Learning Flutter |  |
+| Daniel | Adjust Github, Scrum | Configure environment |  |
+| Francesc | Learning Flutter, Configure environment, Create Project | Define Class Diagram |  |
+| Ziad |  Learning Flutter, Adobe XD, Configure environment | |  |
 
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
@@ -58,7 +58,7 @@ I: Information
 ### Actions
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
-|  |  |  | |
+| Create Flow | Create Mockup Prototype | Daniel | |
 
 T: Task
 D: Decision
