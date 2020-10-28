@@ -107,10 +107,10 @@ I: Information
 
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
-| Albert |  |  |
-| Daniel |  |  |
-| Francesc |  |  |
-| Ziad |  |  |
+| Albert | Working on flutter init project (learning) | learning flutter, start wireframing |  |
+| Daniel | Created base documentation | wireframing |  |
+| Francesc | Started coding app flow (structure, main page, and settings page) | work on internationalization, keep on the app |  |
+| Ziad | learning | wireframing |  |
 
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
