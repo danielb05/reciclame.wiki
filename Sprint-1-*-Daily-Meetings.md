@@ -11,11 +11,19 @@
 | Francesc C.   | Developer  |
 | Ziad A.       | Developer |
 
+**NOTE:**
+
+Instead of using the traditional "What I did Yesterday" and "What I will do Today"
+
+we are using "What have I done since the last meeting" and "What will I do until the next meeting"
+
+because we are not able to meet every day due to class schedules, and the daily meetings take place around 6 pm (mid-afternoon) so we don't get the meaning of "today" confused.
+
 ***
 
 ## DAILY MEETING 21-10-2020
 
-| Who | Yesterday | Today | Problems | 
+| Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
 | Albert | Worked on product backlog (#1, #2, #3, #4, #5, #20)| Keep Learning Flutter; Sprint Planning; Scrum Poker; |  |
 | Daniel | Worked on product backlog (#1, #2, #3, #4, #5, #20) | Keep Learning Flutter; Sprint Planning; Scrum Poker; |  |
@@ -42,12 +50,39 @@ I: Information
 
 ## DAILY MEETING 26-10-2020
 
-| Who | Yesterday | Today | Problems | 
+| Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
 | Albert | Learning Flutter, Configure environment | Learning Flutter, Learning About Backend |  |
 | Daniel | Adjust Github, Scrum | Configure environment, Learning Flutter and About Backend |  |
 | Francesc | Learning Flutter, Configure environment, Create Project | Define Class Diagram, Learning About Backend |  |
 | Ziad |  Learning Flutter, Adobe XD, Configure environment | Learning Flutter, Learning About Backend |  |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|  |  | | |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| Create Flow | Create Mockup Prototype | Daniel | |
+
+T: Task
+D: Decision
+I: Information
+
+
+***
+
+## DAILY MEETING 27-10-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert | learning flutter (dart init concepts, created dart init program, init app flutter app on android studio), install flutter sdk |  work on flutter init tutorial app | |
+| Daniel | Adjust Github (Scrum related tasks), started the documentation, started the PowerPoint presentation | start the mockups  |  |
+| Francesc | Learning Flutter and update class diagram | Define Class Diagram, Learning About Backend |  |
+| Ziad |   | Learning Flutter |  |
 
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
