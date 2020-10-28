@@ -11,3 +11,8 @@
 ## Spring Planing Overview
 
 ![Current Kanban](https://user-images.githubusercontent.com/14106815/97105548-f4ff4e80-16bb-11eb-9a65-e08d7f1c9273.png)
+
+
+#
+- Decisions
+- Why include or not some story
