@@ -11,13 +11,17 @@
 | Francesc C.   | Developer  |
 | Ziad A.       | Developer |
 
-**NOTE:**
+
+```sh
+NOTE:
 
 Instead of using the traditional "What I did Yesterday" and "What I will do Today"
 
-we are using "What have I done since the last meeting" and "What will I do until the next meeting"
+We are using "What have I done since the last meeting" and "What will I do until the next meeting"
 
-because we are not able to meet every day due to class schedules, and the daily meetings take place around 6 pm (mid-afternoon) so we don't get the meaning of "today" confused.
+Because we are not able to meet every day due to class schedules, and the daily meetings take place around 6 pm (mid-afternoon) so we don't get the meaning of "today" confused.
+
+```
 
 ***
 
