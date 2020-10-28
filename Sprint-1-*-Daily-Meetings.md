@@ -102,3 +102,30 @@ I: Information
 T: Task
 D: Decision
 I: Information
+
+## DAILY MEETING 2-10-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert |  |  |
+| Daniel |  |  |
+| Francesc |  |  |
+| Ziad |  |  |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|  |  | | |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|  |  |  | |
+
+T: Task
+D: Decision
+I: Information
+
+
+***
