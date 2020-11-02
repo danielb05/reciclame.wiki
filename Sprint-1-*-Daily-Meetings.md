@@ -103,7 +103,7 @@ T: Task
 D: Decision
 I: Information
 
-## DAILY MEETING 2-10-2020
+## DAILY MEETING 28-10-2020
 
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
@@ -122,6 +122,33 @@ I: Information
 | Type  | Description  | Owner | Deadline |
 |---|---|---|---|
 |  |  |  | |
+
+T: Task
+D: Decision
+I: Information
+
+
+***
+
+## DAILY MEETING 02-11-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert | Learning about Flutter; Reviewing; Paper Prototype | Work on the Bug |  |
+| Daniel | Worked on Financial/economical viability | Adobe XD |  |
+| Francesc | Developing the basic infrastructure; Ziads Code Review  | Internationalization | found a bug with user login |
+| Ziad | Learning about Flutter; Sign Up code and flow | Classification screen, Adobe XD |  |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+| Bug with user login | BUG #47 | Francesc | When logging in for a brief moment the user sees some data he was not supposed to. |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+| T | Review and (if needed) adjust tasks | Daniel | |
 
 T: Task
 D: Decision
