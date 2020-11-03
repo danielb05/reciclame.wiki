@@ -163,9 +163,9 @@ I: Information
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
 | Albert |  |  |  |
-| Daniel | Finished economical documentation, started wireframe adobe xd | Review open issues, finish with XD  |  |
+| Daniel | Finished economical documentation, started wireframe adobe xd, found news api | Review open issues, finish with XD  |  |
 | Francesc | Finished the translations, merged branches | Location dropdown, and develop new pages |
-| Ziad | wireframe adobe xd, use case diagram | Write diagrams documentation |  |
+| Ziad | wireframe adobe xd, use case diagram | Write diagrams documentation, implement news api |  |
 
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
