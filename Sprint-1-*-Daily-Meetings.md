@@ -156,3 +156,61 @@ I: Information
 
 
 ***
+
+
+## DAILY MEETING 03-11-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert |  |  |  |
+| Daniel | Finished economical documentation, started wireframe adobe xd | Review open issues, finish with XD  |  |
+| Francesc | Finished the translations, merged branches | Location dropdown, and develop new pages |
+| Ziad | wireframe adobe xd, use case diagram | Write diagrams documentation |  |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|  |  |  |  |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|  |  |  | |
+
+T: Task
+D: Decision
+I: Information
+
+
+***
+***
+***
+
+
+## DAILY MEETING xx-11-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert |  |  |  |
+| Daniel |  |  |  |
+| Francesc |  |  |
+| Ziad |  |  |  |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|  |  |  |  |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|  |  |  | |
+
+T: Task
+D: Decision
+I: Information
+
+
+***
