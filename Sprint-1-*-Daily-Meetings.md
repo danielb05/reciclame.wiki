@@ -182,6 +182,33 @@ T: Task
 D: Decision
 I: Information
 
+***
+
+
+## DAILY MEETING xx-11-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert | Architecture Diagrama; Requirements Document |  |  |
+| Daniel | diagram xd | fix economical part |  |
+| Francesc | main structure | start classification page |
+| Ziad | document uml diagrams | work on the map |  |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|  |  |  |  |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|  |  |  | |
+
+T: Task
+D: Decision
+I: Information
+
 
 ***
 ***
