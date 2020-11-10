@@ -7,6 +7,8 @@
 | Francesc C.   | Developer  |
 | Ziad A.       | Developer |
 
+
+
 ## Work Scheduled/Performed
 
 | Issue | Brief Description  | Completed  
@@ -38,6 +40,7 @@
 | #56 | Use case Diagram | Yes |
 
 
+
 ## Burn-down Graph
 
 The team worked well together and the sprint advanced smoothly. Although everything was new to all of us - from working with Scrum to the chosen technologies, we were well integrated, everyone was very supportive and open to researching, learning, and even teaching if necessary.
@@ -53,6 +56,9 @@ With that said, we were actually able to finish the Sprint successfully (in time
 
 My overall opinion is that the team did a great job.
 
+
+
+
 ## Burn-up (Velocity) Graph
 
 The ZenHub tool does not offer a Burn-up chart, however, it provides a Velocity Chart, which can be seen below.
@@ -61,9 +67,13 @@ The ZenHub tool does not offer a Burn-up chart, however, it provides a Velocity 
 
 For the time being, we have only finished Sprint-1 so, as the Sprint-2 evolves we will be able to see more developments in this chart and better analyze it.
 
+
+
 ## Client Improvements 
 
 For the conclusions, we need to reflect on the improvement points reflected by our customers. 
+
+**Awaiting Professors' (Clients) Reviews**
 
 | Client Improvement  | Description |  
 |---|---|
