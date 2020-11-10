@@ -12,9 +12,31 @@
 | Action  | Brief Description  | Completed  
 |---|---|---|
 | #54  | Presentation for Sprint 1 | Yes |
-| # |   | Yes |
-| # |   | Yes |
-| # |   | Yes |
+| #2  |  | Yes |
+| #5  |  | Yes |
+| #6  |  | Yes |
+| #17 |  | Yes |
+| #19 |  | Yes |
+| #21 |  | Yes |
+| #22 |  | Yes |
+| #32 |  | Yes |
+| #33 |  | Yes |
+| #34 |  | Yes |
+| #35 |  | Yes |
+| #36 |  | Yes |
+| #38 |  | Yes |
+| #39 |  | Yes |
+| #40 |  | Yes |
+| #41 |  | Yes |
+| #47 |  | Yes |
+| #49 |  | Yes |
+| #50 |  | Yes |
+| #51 |  | Yes |
+| #52 |  | Yes |
+| #53 |  | Yes |
+| #54 |  | Yes |
+| #55 |  | Yes |
+| #56 |   | Yes |
 
 
 ## Burn-down Graph
