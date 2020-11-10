@@ -9,34 +9,33 @@
 
 ## Work Scheduled/Performed
 
-| Action  | Brief Description  | Completed  
+| Issue | Brief Description  | Completed  
 |---|---|---|
-| #54  | Presentation for Sprint 1 | Yes |
-| #2  |  | Yes |
-| #5  |  | Yes |
-| #6  |  | Yes |
-| #17 |  | Yes |
-| #19 |  | Yes |
-| #21 |  | Yes |
-| #22 |  | Yes |
-| #32 |  | Yes |
-| #33 |  | Yes |
-| #34 |  | Yes |
-| #35 |  | Yes |
-| #36 |  | Yes |
-| #38 |  | Yes |
-| #39 |  | Yes |
-| #40 |  | Yes |
-| #41 |  | Yes |
-| #47 |  | Yes |
-| #49 |  | Yes |
-| #50 |  | Yes |
-| #51 |  | Yes |
-| #52 |  | Yes |
-| #53 |  | Yes |
-| #54 |  | Yes |
-| #55 |  | Yes |
-| #56 |   | Yes |
+| #2  | Define App Technology (Flutter) | Yes |
+| #5  | Search functional and non-functional requirements | Yes |
+| #6  | Define Backend/Hosting/Database Technologies | Yes |
+| #17 | Multi-language support | Yes |
+| #19 | Make prototype | Yes |
+| #21 | Develop The Main Structure of the Interface | Yes |
+| #22 | Define Class Diagram / Models | Yes |
+| #32 | Study/Understand the integration between front and back-end | Yes |
+| #33 | Create Flutter Project | Yes |
+| #34 | Learn the Basics of Flutter | Yes |
+| #35 | Configure the Flutter Development Environment | Yes |
+| #36 | Init flutter project structure. | Yes |
+| #38 | Sprint 1 - Scrum Organization | Yes |
+| #39 | Class diagram | Yes |
+| #40 | Search information about i18n or l10n and include it. | Yes |
+| #41 | Search News API | Yes |
+| #47 | !BUG - Few seconds I can see wrong data on Account View | Yes |
+| #49 | List of the App Requirements | Yes |
+| #50 | Create Main use cases | Yes |
+| #51 | L10n | Yes |
+| #52 | Write Financial Factors Document | Yes |
+| #53 | Create Design Document | Yes |
+| #54 | Presentation for Sprint 1 | Yes |
+| #55 | Fixed Bug | Yes |
+| #56 | Use case Diagram | Yes |
 
 
 ## Burn-down Graph
