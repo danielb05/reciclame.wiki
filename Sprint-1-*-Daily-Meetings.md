@@ -185,7 +185,7 @@ I: Information
 ***
 
 
-## DAILY MEETING xx-11-2020
+## DAILY MEETING 04-11-2020
 
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
@@ -211,18 +211,16 @@ I: Information
 
 
 ***
-***
-***
 
 
-## DAILY MEETING xx-11-2020
+## DAILY MEETING 10-11-2020
 
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
-| Albert |  |  |  |
-| Daniel |  |  |  |
-| Francesc |  |  |
-| Ziad |  |  |  |
+| Albert | Finished Documentation, last prototype adjustments, and Presented | Learn/Research about google firebase + flutter |  |
+| Daniel | Finished Documentation, last scrum related adjusts, and Presented | Finish Sprint 1 Documentation |  |
+| Francesc | Finished Documentation, last prototype adjusts, and Presented | Learn/Research about news api |
+| Ziad | Finished Documentation, last prototype adjusts, and Presented | Learn/Research about barcode scanners + flutter |  |
 
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
