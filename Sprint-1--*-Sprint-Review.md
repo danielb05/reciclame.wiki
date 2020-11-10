@@ -19,7 +19,7 @@
 
 *Here we need an image reflecting the advances in the Burn-down graph. Complementing the image, we need a small paragraph describing the Scrum Master opinion about the advances.*
 
-[IMAGE GOES HERE]
+![Sprint 1 Burndown Chart](https://images.zenhubusercontent.com/5f8dc7f5516495760ae9f104/824cb095-ffb7-4132-918f-df2d2cc71d6c)
 
 [DESCRIPTION GOES HERE]
 
