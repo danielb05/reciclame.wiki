@@ -19,25 +19,15 @@
 
 ## Positive, Neutral, and Negative Points
 
-Alb
 | Positive  | Neutral |  Negative |
 |---|---|---|
-|Great team work | Documentation must be in one doc since the beginning | The specific classification/categorization is not yet known|
+|Great teamwork | Documentation must be in one doc since the beginning | The specific classification/categorization is not yet known|
+| Professional team and work| | We should have a better organization of tasks and work in general|
+|Excellent teamwork skills, Excellent Communication, Perfect chemistry between the team members|| |
+|team communication, use teams rather than campus virtual, teamwork, labor division, team motivation, chosen technologies|||
+||adding documentation tasks only later on||
+|||clarity of deliverables, amount of deliverables, not closing issues at the beggining, decisions regarding functionalities|
 
-Dan
-| Positive  | Neutral |  Negative |
-|---|---|---|
-| | | |
-
-Fran
-| Positive  | Neutral |  Negative |
-|---|---|---|
-| | | |
-
-Ziad
-| Positive  | Neutral |  Negative |
-|---|---|---|
-| | | |
 
 ## Restrospective Actions
 
