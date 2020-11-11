@@ -22,7 +22,7 @@
 Alb
 | Positive  | Neutral |  Negative
 |---|---|---|
-| | | |
+|a |b | c|
 
 Dan
 |---|---|---|
