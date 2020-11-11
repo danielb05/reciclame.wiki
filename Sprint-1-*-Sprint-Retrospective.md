@@ -26,7 +26,7 @@
 |Excellent teamwork skills, Excellent Communication, Perfect chemistry between the team members|| |
 |team communication, use teams rather than campus virtual, teamwork, labor division, team motivation, chosen technologies|||
 ||adding documentation tasks only later on||
-|||clarity of deliverables, amount of deliverables, not closing issues at the beggining, decisions regarding functionalities|
+|||clarity of deliverables, amount of deliverables, not closing issues at the beginning, decisions regarding functionalities|
 
 
 ## Restrospective Actions
@@ -43,5 +43,5 @@
 |---|---|
 | Albert P.     | Developer |
 | Daniel V.     | Developer |
-| Francesc C.   | Developer  |
+| Francesc C.   | Developer / Scrum Master |
 | Ziad A.       | Developer | 
