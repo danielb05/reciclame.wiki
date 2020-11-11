@@ -22,7 +22,7 @@
 Alb
 | Positive  | Neutral |  Negative |
 |---|---|---|
-|a |b | c|
+|Great team work | Documentation must be in one doc since the beginning | The specific classification/categorization is not yet known|
 
 Dan
 | Positive  | Neutral |  Negative |
