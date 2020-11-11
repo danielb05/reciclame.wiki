@@ -20,19 +20,22 @@
 ## Positive, Neutral, and Negative Points
 
 Alb
-| Positive  | Neutral |  Negative
+| Positive  | Neutral |  Negative |
 |---|---|---|
 |a |b | c|
 
 Dan
+| Positive  | Neutral |  Negative |
 |---|---|---|
 | | | |
 
 Fran
+| Positive  | Neutral |  Negative |
 |---|---|---|
 | | | |
 
 Ziad
+| Positive  | Neutral |  Negative |
 |---|---|---|
 | | | |
 
