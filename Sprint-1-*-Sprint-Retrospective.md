@@ -22,7 +22,7 @@
 | Positive  | Neutral |  Negative |
 |---|---|---|
 |Great teamwork | Documentation must be in one doc since the beginning | The specific classification/categorization is not yet known|
-| Professional team and work| | We should have a better organization of tasks and work in general|
+| Professional team and work| | We should have a better organization of tasks and work in general |
 |Excellent teamwork skills, Excellent Communication, Perfect chemistry between the team members|| |
 |team communication, use teams rather than campus virtual, teamwork, labor division, team motivation, chosen technologies|||
 ||adding documentation tasks only later on||
@@ -31,11 +31,12 @@
 
 ## Restrospective Actions
 
-| Action  | Description |  
-|---|---|
-| Action 1  | Description of the action to overcome the identified issues  |   
-| Action 2 |  Description of the action to overcome the identified issues  |  
-| Action 3 |  Description of the action to overcome the identified issues  |
+| Action  | Description | Who |
+|---|---|---|
+| Action 1  | Explain classification (Create a doc or something)  | Daniel | 
+| Action 2 |  Improve Organization of tasks  | Francesc  |  
+| Action 3 |  Better communicate with the Professors  | team |
+| Action 4  | Better organize google drive | Daniel | 
 
 ## Next Sprint Team Organization
 
