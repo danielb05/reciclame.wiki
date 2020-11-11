@@ -1,4 +1,4 @@
-## Sprint 1
+## Sprint 2
 
 # Daily Meetings
 
@@ -33,6 +33,7 @@ Because we are not able to meet every day due to class schedules, and the daily 
 | Daniel |  |  |  |
 | Francesc |  |  |  |
 | Ziad |  |  |  |
+
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
 |---|---|---|---|
