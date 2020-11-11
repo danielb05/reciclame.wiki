@@ -19,8 +19,22 @@
 
 ## Positive, Neutral, and Negative Points
 
+Alb
 | Positive  | Neutral |  Negative
 |---|---|---|
+| | | |
+
+Dan
+|---|---|---|
+| | | |
+
+Fran
+|---|---|---|
+| | | |
+
+Ziad
+|---|---|---|
+| | | |
 
 ## Restrospective Actions
 
