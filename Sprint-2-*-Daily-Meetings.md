@@ -8,7 +8,7 @@
 | ------------- | ------------- |
 | Albert P.     | Developer |
 | Daniel V.     | Developer |
-| Francesc C.   | Developer |
+| Francesc C.   | Scrum Master|
 | Ziad A.       | Developer |
 
 
@@ -25,7 +25,7 @@ Because we are not able to meet every day due to class schedules, and the daily 
 
 ***
 
-## DAILY MEETING 21-10-2020
+## DAILY MEETING 11-11-2020
 
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
