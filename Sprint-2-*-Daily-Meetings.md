@@ -31,8 +31,8 @@ Because we are not able to meet every day due to class schedules, and the daily 
 | ------------- | ------------- | ------------- | ------------- |
 | Albert |  Firebase integration and learning | - | - |
 | Daniel | - | Create database with rerecycling products | - |
-| Francesc | Firebase integration and integrate Auth and Sign up | Create Database | The configuration with Firebase |
-| Ziad | API News + UI | Filter the news with the recycling topic |  No important problems |
+| Francesc | Firebase integration and integrate Auth and Sign up | Create Database | - |
+| Ziad | API News + UI | Filter the news with the recycling topic | - |
 
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
