@@ -50,4 +50,31 @@ D: Decision
 I: Information
 
 
+## DAILY MEETING 18-11-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert |  Create web project & auth. with firebase | Continue developing web page | - |
+| Daniel | - | - | - |
+| Francesc | Try to connect the app to the Database | Continue developing the integration with database | - |
+| Ziad | Working and config. the news api (external project) | Include the New API to the flutter project | - |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|  |  | | |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|  |  |  | |
+
+T: Task
+D: Decision
+I: Information
+
+
+
+
 ***
