@@ -75,6 +75,30 @@ T: Task
 D: Decision
 I: Information
 
+## DAILY MEETING 21-11-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert | Creating administrator webpage and integrate Firebase  | Continue developing web page | - |
+| Daniel | Create the new Document | Insert data on Firebase Issue 64  | - |
+| Francesc | Developing the Issue 62 | Continue developing the Issue 62 | - |
+| Ziad | Created the detail view foreach view | Search the way to filter the news. | - |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|  |  | | |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|  |  |  | |
+
+T: Task
+D: Decision
+I: Information
+
 
 
 
