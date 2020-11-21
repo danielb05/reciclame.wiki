@@ -49,6 +49,7 @@ T: Task
 D: Decision
 I: Information
 
+***
 
 ## DAILY MEETING 18-11-2020
 
