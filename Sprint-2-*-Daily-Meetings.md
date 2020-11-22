@@ -99,6 +99,30 @@ T: Task
 D: Decision
 I: Information
 
+## DAILY MEETING 22-11-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert | web with admin section, create new user action  | Edit profile action, reformat web server | - |
+| Daniel | He finished populating database and updating readme | He is working on documentation (multiple) and on slides  | - |
+| Francesc | He finished the #Issue62 | He is starting to develop #Issue15 | - |
+| Ziad | He finished  the issue related to news| He will request the location and define it from the user | - |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|  |  | | |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|  |  |  | |
+
+T: Task
+D: Decision
+I: Information
+
 
 
 
