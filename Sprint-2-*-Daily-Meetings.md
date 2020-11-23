@@ -123,6 +123,31 @@ T: Task
 D: Decision
 I: Information
 
+## DAILY MEETING 23-11-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert | Reformat server, get user data | Edit profile | - |
+| Daniel | worked on all the documentation tasks | Working on the slides | - |
+| Francesc | Help Ziad  | - | - |
+| Ziad | Worked on enhancing the map and getting the current location | I will help in the documentation and in the powerpoint presentation | - |
+
+### Problems/Difficulties
+| Problem  | Task  | Owner | Description |
+|---|---|---|---|
+|  |  | | |
+
+
+### Actions
+| Type  | Description  | Owner | Deadline |
+|---|---|---|---|
+|  |  |  | |
+
+T: Task
+D: Decision
+I: Information
+
+
 
 
 
