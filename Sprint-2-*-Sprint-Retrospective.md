@@ -12,32 +12,42 @@
 
 | Team Member  | Issue Found  |  
 |---|---|
-| Albert P. | Need to know exactly what do professors expect from us  |   
-| Daniel V. |  I am sorry I could not help as much, but i hope to be able to make up to it this sprint, however the rest of the team was great and was able to make a great job. The team and the project are evolving a lot. I didn´t like the way that we were coerced into creating the admin part, but in the end it is looking great and adds a lot to the project. |  
-| Francesc C. |  I really liked how to integrate both new technologies and the great communication.|
-| Ziad A.|  I would like to thank every member in our team for their commitment and for their hard work. The most important thing and what really matters that our hard work payed off.|
+| Albert P. | Know what professors expect from us and finally know how to classify the products/objects. The tasks were well-defined, and we organized the work so well.  |   
+| Daniel V. |  I am sorry I could not help as much, but I hope to be able to make up for it this sprint, however, the rest of the team was great and was able to make a great job. The team and the project are evolving a lot. I didn´t like the way that we were coerced into creating the admin part, but in the end, it is looking great and adds a lot to the project. |  
+| Francesc C. |  I really liked how to integrate both new technologies and great communication.|
+| Ziad A.|  I would like to thank every member of our team for their commitment and for their hard work. The most important thing and what really matters that our hard work paid off.|
 
 ## Positive, Neutral, and Negative Points
 
 | Positive  | Neutral |  Negative |
 |---|---|---|
-| Tasks well defined, and good organitzations | even one team member was sick, we ahieved the srpint goals | need better professors comunication |
-| Perfect time management skills. Perfect team work. Excellent communication. We were more organized in this sprint. | | |
-| We didn't know the requirements of the presentation (What to focus on).wereuseless | oor communication with the professors. Someone told us to have an administration part (Website) and someone told us that it's useless because we are using Firebase.| |
-| Team worked great even though there was a sick team member, great communication, very well organized, the app and the frontend are evolving beutifully| | |
-|  | | sprint too short, too much work to do, i was sick and couldn't work as much, confusing infos about presentation content|
+| Tasks well defined, and good organizations | even though one team member was sick, we achieved the sprint goals | need better professors communication|
+| Perfect time management skills. Perfect teamwork. Excellent communication. We were more organized in this sprint. | | sprint too short |
+| We didn't know the requirements of the presentation (What to focus on).wereuseless | poor communication with the professors. Someone told us to have an administration part (Website) and someone told us that it's useless because we are using Firebase.| too much work to do |
+| Team worked great even though there was a sick | | I was sick and couldn't work as much |
+| great communication | | Confusing info about presentation content|
+| Team member very well organized | | |
+| The app and the frontend are evolving beautifully | | |
 
 
-
-## Restrospective Actions
+## Sprint 1 - Restrospective Actions
 
 | Action  | Description | Who |
 |---|---|---|
-| Action 1 |  Know what professors expect from us and finally know how to classify the products/objects. The tasks were well-defined, and we organized the work so good.  | Albert| 
-| Action 2 |   Explain classification (Create a doc or something), talk to the teachers in order to define the exact content of the presentation | Daniel|  
-| Action 3 |  Better communicate with the Professors  | team |
-| Action 4 |  Better organize google drive | Daniel | 
-| Action 5 |  Have the tasks more clearly defined as early as possible  | team |
+| Action 1 | Talk to the teachers in order to define the exact content of the presentation| Team | 
+| Action 2 | Explain classification (Create a doc or something)  | Daniel |  
+| Action 3 | Better communicate with the Professors  | Team |
+
+## Sprint 1 - Restrospective Actions Follow Up
+
+| Action  | Description | Who |Conclusion|
+|---|---|---|---|
+| Action 1 | Explain classification (Create a doc or something)  | Daniel | Will be created in this sprint due to the lack of time |
+| Action 2 |  Improve Organization of tasks  | Francesc  | It evolved |
+| Action 3 |  Better communicate with the Professors  | team | We have to try to keep working on it agian |
+| Action 4 |  Better organize google drive | Daniel | We barely used Google Drive this time, so no actions needed |
+| Action 5 |  Have the tasks more clearly defined as early as possible  | team | It evolved |
+
 
 ## Next Sprint Team Organization
 
