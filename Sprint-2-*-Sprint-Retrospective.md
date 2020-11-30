@@ -22,9 +22,9 @@
 | Positive  | Neutral |  Negative |
 |---|---|---|
 | Tasks well defined | even though one team member was sick, we achieved the sprint goals | need better professors communication |
-| Perfect time management skills | | Sprint too short |
+| Perfect time management skills | Someone told us to have an administration part (Website) and someone told us that it's useless because we are using Firebase. | Sprint too short |
 |  We were more organized in this sprint | Poor communication with the professors. | too much work to do |
-| Team worked great even though there was a sick | Someone told us to have an administration part (Website) and someone told us that it's useless because we are using Firebase. | I was sick and couldn't work as much |
+| Team worked great even though there was a sick | | I was sick and couldn't work as much |
 | great communication | | Confusing info about presentation content |
 | Team member very well organized | | We didn't know the requirements of the presentation (What to focus on) |
 | The app and the frontend are evolving beautifully | | |
