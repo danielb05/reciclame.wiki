@@ -32,7 +32,7 @@
 | Perfect teamwork | | |
 | Excellent communication | | |
 
-## Sprint 1 - Restrospective Actions
+## Sprint 2 - Restrospective Actions
 
 | Action  | Description | Who |
 |---|---|---|
