@@ -46,7 +46,7 @@
 |---|---|---|---|
 | Action 1 | Explain classification (Create a doc or something)  | Daniel | Will be created in this sprint due to the lack of time |
 | Action 2 |  Improve Organization of tasks  | Francesc  | It evolved |
-| Action 3 |  Better communicate with the Professors  | team | We have to try to keep working on it agian |
+| Action 3 |  Better communicate with the Professors  | team | We have to try to keep working on it again |
 | Action 4 |  Better organize google drive | Daniel | We barely used Google Drive this time, so no actions needed |
 | Action 5 |  Have the tasks more clearly defined as early as possible  | team | It evolved |
 
