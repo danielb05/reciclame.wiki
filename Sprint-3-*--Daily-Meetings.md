@@ -51,7 +51,7 @@ I: Information
 
 ***
 
-## DAILY MEETING 10-11-2020
+## DAILY MEETING xx-12-2020
 
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
