@@ -29,10 +29,10 @@ Because we are not able to meet every day due to class schedules, and the daily 
 
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
-| Albert | |  |  |
+| Albert | Enhanced the admin part| Will keep improving the website |  |
 | Daniel | worked on issue 18 - show categories | finish working on issue 18 - show categories |  |
-| Francesc |  |  |  |
-| Ziad |  | |  |
+| Francesc | Filter by name using the firebase |Will finish working on the items details  |  |
+| Ziad | Pin some recycling bins locations on the map | Will continue enhancing the map |  |
 
 ### Problems/Difficulties
 | Problem  | Task  | Owner | Description |
