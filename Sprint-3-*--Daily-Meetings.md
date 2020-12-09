@@ -51,6 +51,33 @@ I: Information
 
 ***
 
+## DAILY MEETING 09-12-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert | Working on making the web page responsive and remodeling some contact and adding about us to the website| Issue #94 Admin - finish crud of users| |
+| Daniel |Worked further on the issue #18 | Will finish issue #18 and upload images to the database|  |
+| Francesc | Finished the search Product by name. (issue #7)|Will do the search by material part. (issue #8) | |
+| Ziad |Finished working on the map (Added some pins to the map retrieved from the Firestore as locations) Issue #67| |  |
+
+## DAILY MEETING xx-12-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert | | |  |
+| Daniel | | |  |
+| Francesc | | |
+| Ziad | | |  |
+
+## DAILY MEETING xx-12-2020
+
+| Who | Have Done | Will Do | Problems | 
+| ------------- | ------------- | ------------- | ------------- |
+| Albert | | |  |
+| Daniel | | |  |
+| Francesc | | |
+| Ziad | | |  |
+
 ## DAILY MEETING xx-12-2020
 
 | Who | Have Done | Will Do | Problems | 
