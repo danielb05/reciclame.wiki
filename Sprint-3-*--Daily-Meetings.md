@@ -58,7 +58,7 @@ I: Information
 | Albert | Working on making the web page responsive and remodeling some contact and adding an about us form to the website| Issue #94 Admin - Finish crud of users| |
 | Daniel |Worked further on the issue #18 | Will finish issue #18 and upload images to the database|  |
 | Francesc | Finished the search Product by name. (issue #7)|Will do the search by material part. (issue #8) | |
-| Ziad |Finished working on the map (Added some pins to the map retrieved from the Firestore as locations) Issue #67| |  |
+| Ziad |Finished working on the map (Added some pins to the map retrieved from the Firestore as locations) Issue #67|Work on the documentation and establish the user stories tables |  |
 
 ## DAILY MEETING xx-12-2020
 
