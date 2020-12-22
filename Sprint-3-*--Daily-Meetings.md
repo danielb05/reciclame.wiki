@@ -60,23 +60,23 @@ I: Information
 | Francesc | Finished the search Product by name. (issue #7)|Will do the search by material part. (issue #8) | |
 | Ziad |Finished working on the map (Added some pins to the map retrieved from the Firestore as locations) Issue #67|Work on the documentation and establish the user stories tables |  |
 
-## DAILY MEETING xx-12-2020
+## DAILY MEETING 12-12-2020
 
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
-| Albert | | |  |
-| Daniel | | |  |
-| Francesc | | |
-| Ziad | | |  |
+| Albert |Admin - show statistics (create dashboard) #92|Admin - finish CRUD of user (edit, list, delete) #94 |  |
+| Daniel | Issue #18 and uploaded images to the database| Work on the documentation and on the PowerPoint presentation and have an image in case we don't have an item cataloged issue #98 and include quantity table in the Database issue #95|  |
+| Francesc | Search by material part (issue #8) and search by name Issue #7| Implement a mechanism of counting how much the users recycle. Issue #46 and do the history of recycled items #43| |
+| Ziad | Finished the user stories| Managing and monitoring the scrum part and helping the team in their tasks|  |
 
-## DAILY MEETING xx-12-2020
+## DAILY MEETING 19-12-2020
 
 | Who | Have Done | Will Do | Problems | 
 | ------------- | ------------- | ------------- | ------------- |
-| Albert | | |  |
-| Daniel | | |  |
-| Francesc | | |
-| Ziad | | |  |
+| Albert | Finished CRUD of user (edit, list, delete) issue #94| Working on the enhancement and the design of the website and testing it |  |
+| Daniel |Have an image in case we don't have an item cataloged issue #98 and include quantity table in the Database issue #95 | Work on the documentation and on the PowerPoint presentation|  |
+| Francesc |History of recycled items #43 | Help in the documentation and the presentation| |
+| Ziad | Organize our scrum part and work on the documentation| Will continue helping in the documentation and in the presentation|  |
 
 ## DAILY MEETING xx-12-2020
 
